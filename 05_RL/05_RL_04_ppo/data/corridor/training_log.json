@@ -1,0 +1,92 @@
+{
+  "batches": {
+    "batch001": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 14,
+      "backbone_frozen": true,
+      "collision_phase": 1,
+      "resume_model": null
+    },
+    "batch002": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 15,
+      "backbone_frozen": true,
+      "collision_phase": 1,
+      "resume_model": "../models/stage6/policy_batch001_final.zip"
+    },
+    "batch003": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 6,
+      "backbone_frozen": true,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch002_final.zip"
+    },
+    "batch004": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 11,
+      "backbone_frozen": true,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch003_final.zip"
+    },
+    "batch005": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 12,
+      "backbone_frozen": true,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch004_final.zip"
+    },
+    "batch006": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 14,
+      "backbone_frozen": true,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch005_final.zip"
+    },
+    "batch007": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 11,
+      "backbone_frozen": false,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch006_final.zip"
+    },
+    "batch009": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 10,
+      "backbone_frozen": false,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch006_final.zip"
+    },
+    "batch010": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 2,
+      "backbone_frozen": false,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch009_final.zip"
+    },
+    "batch011": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 11,
+      "backbone_frozen": true,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch006_final.zip"
+    },
+    "batch012": {
+      "level": 99,
+      "episodes": 16,
+      "successes": 7,
+      "backbone_frozen": true,
+      "collision_phase": 2,
+      "resume_model": "../models/stage6/policy_batch011_final.zip"
+    }
+  }
+}

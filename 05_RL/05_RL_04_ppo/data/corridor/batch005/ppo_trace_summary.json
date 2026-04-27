@@ -1,0 +1,146 @@
+[
+  {
+    "ep_key": "ep_000001",
+    "scene_id": "level99_seed0",
+    "level": 99,
+    "episode_return": 80.41452275201699,
+    "episode_length": 1003,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000002",
+    "scene_id": "level99_seed0",
+    "level": 99,
+    "episode_return": 100.00343478336927,
+    "episode_length": 537,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000003",
+    "scene_id": "level99_seed0",
+    "level": 99,
+    "episode_return": 107.27763586297631,
+    "episode_length": 584,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000004",
+    "scene_id": "level99_seed0",
+    "level": 99,
+    "episode_return": -6.028952874541282,
+    "episode_length": 126,
+    "success": false,
+    "collision": true
+  },
+  {
+    "ep_key": "ep_000005",
+    "scene_id": "level99_seed0",
+    "level": 99,
+    "episode_return": 93.66336658097802,
+    "episode_length": 648,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000006",
+    "scene_id": "level99_seed954",
+    "level": 99,
+    "episode_return": 121.75851149298258,
+    "episode_length": 575,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000007",
+    "scene_id": "level99_seed954",
+    "level": 99,
+    "episode_return": 109.96874690525226,
+    "episode_length": 583,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000008",
+    "scene_id": "level99_seed954",
+    "level": 99,
+    "episode_return": 147.88233033448452,
+    "episode_length": 509,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000009",
+    "scene_id": "level99_seed954",
+    "level": 99,
+    "episode_return": 126.2857786327973,
+    "episode_length": 488,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000010",
+    "scene_id": "level99_seed257",
+    "level": 99,
+    "episode_return": -31.967624651789663,
+    "episode_length": 348,
+    "success": false,
+    "collision": true
+  },
+  {
+    "ep_key": "ep_000011",
+    "scene_id": "level99_seed257",
+    "level": 99,
+    "episode_return": 146.5584341010451,
+    "episode_length": 418,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000012",
+    "scene_id": "level99_seed257",
+    "level": 99,
+    "episode_return": 140.60796109385782,
+    "episode_length": 473,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000013",
+    "scene_id": "level99_seed257",
+    "level": 99,
+    "episode_return": 124.5356932674348,
+    "episode_length": 411,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000014",
+    "scene_id": "level99_seed507",
+    "level": 99,
+    "episode_return": -2.838213642388575,
+    "episode_length": 249,
+    "success": false,
+    "collision": true
+  },
+  {
+    "ep_key": "ep_000015",
+    "scene_id": "level99_seed507",
+    "level": 99,
+    "episode_return": 168.27546799460416,
+    "episode_length": 526,
+    "success": true,
+    "collision": false
+  },
+  {
+    "ep_key": "ep_000016",
+    "scene_id": "level99_seed507",
+    "level": 99,
+    "episode_return": -29.48081255741418,
+    "episode_length": 275,
+    "success": false,
+    "collision": true
+  }
+]

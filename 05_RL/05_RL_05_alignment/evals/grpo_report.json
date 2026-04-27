@@ -1,0 +1,33 @@
+{
+  "summary": {
+    "total_groups": 18,
+    "total_episodes": 72,
+    "discarded_groups": 12,
+    "batches_used": 6
+  },
+  "baseline_ppo": {
+    "description": "All trajectories (PPO original distribution)",
+    "success_rate": 0.7222,
+    "mean_score": 2.0132,
+    "std_score": 1.4273,
+    "mean_advantage": 0.0,
+    "top1_ratio": 0.25
+  },
+  "grpo_selected": {
+    "description": "Best trajectory per group (GRPO re-ranking selects rank=1)",
+    "success_rate": 0.9444,
+    "mean_score": 2.7327,
+    "mean_advantage": 0.9428,
+    "mean_return": 128.113
+  },
+  "improvement": {
+    "success_rate_delta": 0.2222,
+    "score_delta": 0.7194,
+    "interpretation": "Upper bound estimate assuming perfect trajectory selection (oracle). GRPO re-ranking consistently identifies higher-quality behaviors within each group. Actual online improvement depends on xAI/DeepSeek scoring in xAI project."
+  },
+  "group_score_distribution": {
+    "mean_group_std": 0.8235,
+    "note": "mean_group_std > 0 confirms within-group diversity exists, validating that GRPO ranking is meaningful (not all trajectories equal)."
+  },
+  "architecture_note": "PPO remains the sole production-level policy. GRPO demonstrates relative preference alignment without modifying PPO weights. grpo_adapter slot reserved for xAI/DeepSeek integration."
+}

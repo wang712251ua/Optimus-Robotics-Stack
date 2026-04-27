@@ -1,0 +1,2700 @@
+[
+  {
+    "file_path": "images/frame_r1_0000.png",
+    "round": 1,
+    "frame_id": 0,
+    "theta_deg": 5.0,
+    "position": {
+      "x": 4.9809734904587275,
+      "y": 0.4357787137382908,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.737277336810124,
+      "w": 0.6755902076156604
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0001.png",
+    "round": 1,
+    "frame_id": 1,
+    "theta_deg": 5.0,
+    "position": {
+      "x": 4.9809734904587275,
+      "y": 0.4357787137382908,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.737277336810124,
+      "w": 0.6755902076156604
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0002.png",
+    "round": 1,
+    "frame_id": 2,
+    "theta_deg": 10.0,
+    "position": {
+      "x": 4.92403876506104,
+      "y": 0.8682408883346516,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.766044443118978,
+      "w": 0.6427876096865394
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0003.png",
+    "round": 1,
+    "frame_id": 3,
+    "theta_deg": 20.0,
+    "position": {
+      "x": 4.698463103929543,
+      "y": 1.7101007166283435,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8191520442889918,
+      "w": 0.5735764363510462
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0004.png",
+    "round": 1,
+    "frame_id": 4,
+    "theta_deg": 25.0,
+    "position": {
+      "x": 4.531538935183249,
+      "y": 2.1130913087034973,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8433914458128857,
+      "w": 0.5372996083468239
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0005.png",
+    "round": 1,
+    "frame_id": 5,
+    "theta_deg": 25.0,
+    "position": {
+      "x": 4.531538935183249,
+      "y": 2.1130913087034973,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8433914458128857,
+      "w": 0.5372996083468239
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0006.png",
+    "round": 1,
+    "frame_id": 6,
+    "theta_deg": 29.999999999999996,
+    "position": {
+      "x": 4.330127018922194,
+      "y": 2.4999999999999996,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8660254037844386,
+      "w": 0.5000000000000001
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0007.png",
+    "round": 1,
+    "frame_id": 7,
+    "theta_deg": 35.0,
+    "position": {
+      "x": 4.095760221444959,
+      "y": 2.8678821817552302,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8870108331782217,
+      "w": 0.46174861323503386
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0008.png",
+    "round": 1,
+    "frame_id": 8,
+    "theta_deg": 40.0,
+    "position": {
+      "x": 3.83022221559489,
+      "y": 3.2139380484326963,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9063077870366499,
+      "w": 0.42261826174069944
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0009.png",
+    "round": 1,
+    "frame_id": 9,
+    "theta_deg": 45.0,
+    "position": {
+      "x": 3.5355339059327378,
+      "y": 3.5355339059327373,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9238795325112867,
+      "w": 0.38268343236508984
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0010.png",
+    "round": 1,
+    "frame_id": 10,
+    "theta_deg": 50.0,
+    "position": {
+      "x": 3.2139380484326967,
+      "y": 3.83022221559489,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9396926207859083,
+      "w": 0.3420201433256688
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0011.png",
+    "round": 1,
+    "frame_id": 11,
+    "theta_deg": 54.99999999999999,
+    "position": {
+      "x": 2.8678821817552307,
+      "y": 4.095760221444959,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9537169507482268,
+      "w": 0.3007057995042733
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0012.png",
+    "round": 1,
+    "frame_id": 12,
+    "theta_deg": 59.99999999999999,
+    "position": {
+      "x": 2.5000000000000004,
+      "y": 4.330127018922193,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9659258262890682,
+      "w": 0.25881904510252096
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0013.png",
+    "round": 1,
+    "frame_id": 13,
+    "theta_deg": 65.0,
+    "position": {
+      "x": 2.1130913087034973,
+      "y": 4.531538935183249,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9762960071199334,
+      "w": 0.2164396139381029
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0014.png",
+    "round": 1,
+    "frame_id": 14,
+    "theta_deg": 70.0,
+    "position": {
+      "x": 1.7101007166283442,
+      "y": 4.698463103929542,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.984807753012208,
+      "w": 0.17364817766693041
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0015.png",
+    "round": 1,
+    "frame_id": 15,
+    "theta_deg": 74.99999999999999,
+    "position": {
+      "x": 1.2940952255126048,
+      "y": 4.829629131445341,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9914448613738104,
+      "w": 0.1305261922200517
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0016.png",
+    "round": 1,
+    "frame_id": 16,
+    "theta_deg": 80.0,
+    "position": {
+      "x": 0.8682408883346521,
+      "y": 4.92403876506104,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9961946980917455,
+      "w": 0.08715574274765814
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0017.png",
+    "round": 1,
+    "frame_id": 17,
+    "theta_deg": 85.0,
+    "position": {
+      "x": 0.4357787137382907,
+      "y": 4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9990482215818578,
+      "w": 0.04361938736533601
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0018.png",
+    "round": 1,
+    "frame_id": 18,
+    "theta_deg": 90.0,
+    "position": {
+      "x": 3.061616997868383e-16,
+      "y": 5.0,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 1.0,
+      "w": 6.123233995736766e-17
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0019.png",
+    "round": 1,
+    "frame_id": 19,
+    "theta_deg": 95.0,
+    "position": {
+      "x": -0.4357787137382901,
+      "y": 4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9990482215818578,
+      "w": -0.04361938736533589
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0020.png",
+    "round": 1,
+    "frame_id": 20,
+    "theta_deg": 100.0,
+    "position": {
+      "x": -0.8682408883346515,
+      "y": 4.92403876506104,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9961946980917455,
+      "w": -0.08715574274765801
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0021.png",
+    "round": 1,
+    "frame_id": 21,
+    "theta_deg": 105.00000000000001,
+    "position": {
+      "x": -1.2940952255126041,
+      "y": 4.8296291314453415,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9914448613738104,
+      "w": -0.1305261922200516
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0022.png",
+    "round": 1,
+    "frame_id": 22,
+    "theta_deg": 109.99999999999999,
+    "position": {
+      "x": -1.7101007166283424,
+      "y": 4.698463103929543,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9848077530122081,
+      "w": -0.17364817766693008
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0023.png",
+    "round": 1,
+    "frame_id": 23,
+    "theta_deg": 115.0,
+    "position": {
+      "x": -2.113091308703497,
+      "y": 4.53153893518325,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9762960071199334,
+      "w": -0.2164396139381028
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0024.png",
+    "round": 1,
+    "frame_id": 24,
+    "theta_deg": 119.99999999999999,
+    "position": {
+      "x": -2.499999999999999,
+      "y": 4.330127018922194,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9659258262890683,
+      "w": -0.25881904510252063
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0025.png",
+    "round": 1,
+    "frame_id": 25,
+    "theta_deg": 125.00000000000001,
+    "position": {
+      "x": -2.8678821817552307,
+      "y": 4.095760221444959,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9537169507482269,
+      "w": -0.3007057995042731
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0026.png",
+    "round": 1,
+    "frame_id": 26,
+    "theta_deg": 135.0,
+    "position": {
+      "x": -3.5355339059327373,
+      "y": 3.5355339059327378,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9238795325112867,
+      "w": -0.3826834323650897
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0027.png",
+    "round": 1,
+    "frame_id": 27,
+    "theta_deg": 140.0,
+    "position": {
+      "x": -3.8302222155948895,
+      "y": 3.2139380484326976,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.90630778703665,
+      "w": -0.42261826174069933
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0028.png",
+    "round": 1,
+    "frame_id": 28,
+    "theta_deg": 140.0,
+    "position": {
+      "x": -3.8302222155948895,
+      "y": 3.2139380484326976,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.90630778703665,
+      "w": -0.42261826174069933
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0029.png",
+    "round": 1,
+    "frame_id": 29,
+    "theta_deg": 149.99999999999997,
+    "position": {
+      "x": -4.330127018922193,
+      "y": 2.5000000000000018,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8660254037844387,
+      "w": -0.4999999999999998
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0030.png",
+    "round": 1,
+    "frame_id": 30,
+    "theta_deg": 149.99999999999997,
+    "position": {
+      "x": -4.330127018922193,
+      "y": 2.5000000000000018,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8660254037844387,
+      "w": -0.4999999999999998
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0031.png",
+    "round": 1,
+    "frame_id": 31,
+    "theta_deg": 155.0,
+    "position": {
+      "x": -4.531538935183249,
+      "y": 2.1130913087034973,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8433914458128856,
+      "w": -0.537299608346824
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0032.png",
+    "round": 1,
+    "frame_id": 32,
+    "theta_deg": 160.0,
+    "position": {
+      "x": -4.698463103929542,
+      "y": 1.7101007166283444,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8191520442889917,
+      "w": -0.5735764363510462
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0033.png",
+    "round": 1,
+    "frame_id": 33,
+    "theta_deg": 165.00000000000003,
+    "position": {
+      "x": -4.8296291314453415,
+      "y": 1.2940952255126028,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.7933533402912352,
+      "w": -0.6087614290087207
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0034.png",
+    "round": 1,
+    "frame_id": 34,
+    "theta_deg": 170.0,
+    "position": {
+      "x": -4.92403876506104,
+      "y": 0.8682408883346514,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.766044443118978,
+      "w": -0.6427876096865394
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0035.png",
+    "round": 1,
+    "frame_id": 35,
+    "theta_deg": 175.0,
+    "position": {
+      "x": -4.9809734904587275,
+      "y": 0.43577871373829097,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.7372773368101241,
+      "w": -0.6755902076156602
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0036.png",
+    "round": 1,
+    "frame_id": 36,
+    "theta_deg": 185.0,
+    "position": {
+      "x": -4.9809734904587275,
+      "y": -0.4357787137382897,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6755902076156604,
+      "w": -0.737277336810124
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0037.png",
+    "round": 1,
+    "frame_id": 37,
+    "theta_deg": 185.0,
+    "position": {
+      "x": -4.9809734904587275,
+      "y": -0.4357787137382897,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6755902076156604,
+      "w": -0.737277336810124
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0038.png",
+    "round": 1,
+    "frame_id": 38,
+    "theta_deg": 190.0,
+    "position": {
+      "x": -4.924038765061041,
+      "y": -0.8682408883346502,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6427876096865395,
+      "w": -0.7660444431189779
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0039.png",
+    "round": 1,
+    "frame_id": 39,
+    "theta_deg": 194.99999999999997,
+    "position": {
+      "x": -4.829629131445342,
+      "y": -1.2940952255126017,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6087614290087209,
+      "w": -0.793353340291235
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0040.png",
+    "round": 1,
+    "frame_id": 40,
+    "theta_deg": 200.0,
+    "position": {
+      "x": -4.698463103929543,
+      "y": -1.7101007166283433,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.5735764363510464,
+      "w": -0.8191520442889916
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0041.png",
+    "round": 1,
+    "frame_id": 41,
+    "theta_deg": 204.99999999999997,
+    "position": {
+      "x": -4.531538935183251,
+      "y": -2.1130913087034946,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.5372996083468241,
+      "w": -0.8433914458128855
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0042.png",
+    "round": 1,
+    "frame_id": 42,
+    "theta_deg": 210.00000000000003,
+    "position": {
+      "x": -4.330127018922193,
+      "y": -2.5000000000000004,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.49999999999999994,
+      "w": -0.8660254037844387
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0043.png",
+    "round": 1,
+    "frame_id": 43,
+    "theta_deg": 214.99999999999997,
+    "position": {
+      "x": -4.09576022144496,
+      "y": -2.8678821817552294,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.46174861323503436,
+      "w": -0.8870108331782215
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0044.png",
+    "round": 1,
+    "frame_id": 44,
+    "theta_deg": 219.99999999999997,
+    "position": {
+      "x": -3.8302222155948917,
+      "y": -3.2139380484326945,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226182617406999,
+      "w": -0.9063077870366497
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0045.png",
+    "round": 1,
+    "frame_id": 45,
+    "theta_deg": 225.0,
+    "position": {
+      "x": -3.5355339059327386,
+      "y": -3.5355339059327373,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3826834323650899,
+      "w": -0.9238795325112867
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0046.png",
+    "round": 1,
+    "frame_id": 46,
+    "theta_deg": 230.0,
+    "position": {
+      "x": -3.2139380484326976,
+      "y": -3.8302222155948895,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3420201433256689,
+      "w": -0.9396926207859083
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0047.png",
+    "round": 1,
+    "frame_id": 47,
+    "theta_deg": 235.00000000000003,
+    "position": {
+      "x": -2.8678821817552285,
+      "y": -4.09576022144496,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3007057995042729,
+      "w": -0.953716950748227
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0048.png",
+    "round": 1,
+    "frame_id": 48,
+    "theta_deg": 239.99999999999997,
+    "position": {
+      "x": -2.500000000000002,
+      "y": -4.330127018922192,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.258819045102521,
+      "w": -0.9659258262890682
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0049.png",
+    "round": 1,
+    "frame_id": 49,
+    "theta_deg": 244.99999999999997,
+    "position": {
+      "x": -2.1130913087035,
+      "y": -4.5315389351832485,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.21643961393810318,
+      "w": -0.9762960071199333
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0050.png",
+    "round": 1,
+    "frame_id": 50,
+    "theta_deg": 255.00000000000003,
+    "position": {
+      "x": -1.2940952255126033,
+      "y": -4.8296291314453415,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.13052619222005157,
+      "w": -0.9914448613738104
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0051.png",
+    "round": 1,
+    "frame_id": 51,
+    "theta_deg": 255.00000000000003,
+    "position": {
+      "x": -1.2940952255126033,
+      "y": -4.8296291314453415,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.13052619222005157,
+      "w": -0.9914448613738104
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0052.png",
+    "round": 1,
+    "frame_id": 52,
+    "theta_deg": 260.0,
+    "position": {
+      "x": -0.8682408883346516,
+      "y": -4.92403876506104,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0871557427476582,
+      "w": -0.9961946980917455
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0053.png",
+    "round": 1,
+    "frame_id": 53,
+    "theta_deg": 265.0,
+    "position": {
+      "x": -0.43577871373829125,
+      "y": -4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.04361938736533607,
+      "w": -0.9990482215818578
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0054.png",
+    "round": 1,
+    "frame_id": 54,
+    "theta_deg": 270.0,
+    "position": {
+      "x": -9.184850993605148e-16,
+      "y": -5.0,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 1.2246467991473532e-16,
+      "w": -1.0
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0055.png",
+    "round": 1,
+    "frame_id": 55,
+    "theta_deg": 275.0,
+    "position": {
+      "x": 0.43577871373828947,
+      "y": -4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.04361938736533583,
+      "w": -0.9990482215818578
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0056.png",
+    "round": 1,
+    "frame_id": 56,
+    "theta_deg": 280.0,
+    "position": {
+      "x": 0.8682408883346499,
+      "y": -4.924038765061041,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.08715574274765794,
+      "w": -0.9961946980917455
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0057.png",
+    "round": 1,
+    "frame_id": 57,
+    "theta_deg": 285.0,
+    "position": {
+      "x": 1.2940952255126015,
+      "y": -4.829629131445342,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.13052619222005132,
+      "w": -0.9914448613738105
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0058.png",
+    "round": 1,
+    "frame_id": 58,
+    "theta_deg": 290.0,
+    "position": {
+      "x": 1.7101007166283448,
+      "y": -4.698463103929542,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.17364817766693047,
+      "w": -0.984807753012208
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0059.png",
+    "round": 1,
+    "frame_id": 59,
+    "theta_deg": 294.99999999999994,
+    "position": {
+      "x": 2.113091308703494,
+      "y": -4.531538935183251,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.21643961393810252,
+      "w": -0.9762960071199335
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0060.png",
+    "round": 1,
+    "frame_id": 60,
+    "theta_deg": 299.99999999999994,
+    "position": {
+      "x": 2.4999999999999964,
+      "y": -4.330127018922195,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.25881904510252035,
+      "w": -0.9659258262890684
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0061.png",
+    "round": 1,
+    "frame_id": 61,
+    "theta_deg": 305.0,
+    "position": {
+      "x": 2.8678821817552302,
+      "y": -4.095760221444959,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.30070579950427306,
+      "w": -0.9537169507482269
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0062.png",
+    "round": 1,
+    "frame_id": 62,
+    "theta_deg": 310.0,
+    "position": {
+      "x": 3.2139380484326963,
+      "y": -3.8302222155948904,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.34202014332566866,
+      "w": -0.9396926207859084
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0063.png",
+    "round": 1,
+    "frame_id": 63,
+    "theta_deg": 315.0,
+    "position": {
+      "x": 3.535533905932737,
+      "y": -3.5355339059327386,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.38268343236508967,
+      "w": -0.9238795325112868
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0064.png",
+    "round": 1,
+    "frame_id": 64,
+    "theta_deg": 320.0,
+    "position": {
+      "x": 3.830222215594889,
+      "y": -3.213938048432698,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.4226182617406993,
+      "w": -0.90630778703665
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0065.png",
+    "round": 1,
+    "frame_id": 65,
+    "theta_deg": 325.0,
+    "position": {
+      "x": 4.095760221444958,
+      "y": -2.8678821817552325,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.46174861323503374,
+      "w": -0.8870108331782218
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0066.png",
+    "round": 1,
+    "frame_id": 66,
+    "theta_deg": 330.00000000000006,
+    "position": {
+      "x": 4.3301270189221945,
+      "y": -2.4999999999999982,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.5000000000000001,
+      "w": -0.8660254037844386
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0067.png",
+    "round": 1,
+    "frame_id": 67,
+    "theta_deg": 335.0,
+    "position": {
+      "x": 4.5315389351832485,
+      "y": -2.1130913087035,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.5372996083468236,
+      "w": -0.8433914458128858
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0068.png",
+    "round": 1,
+    "frame_id": 68,
+    "theta_deg": 340.0,
+    "position": {
+      "x": 4.698463103929543,
+      "y": -1.710100716628343,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.5735764363510462,
+      "w": -0.8191520442889918
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0069.png",
+    "round": 1,
+    "frame_id": 69,
+    "theta_deg": 345.0,
+    "position": {
+      "x": 4.8296291314453415,
+      "y": -1.2940952255126035,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.6087614290087207,
+      "w": -0.7933533402912352
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r1_0070.png",
+    "round": 1,
+    "frame_id": 70,
+    "theta_deg": 350.0,
+    "position": {
+      "x": 4.92403876506104,
+      "y": -0.868240888334652,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.6427876096865393,
+      "w": -0.766044443118978
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0071.png",
+    "round": 2,
+    "frame_id": 71,
+    "theta_deg": 5.0,
+    "position": {
+      "x": 4.9809734904587275,
+      "y": 0.4357787137382908,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.737277336810124,
+      "w": 0.6755902076156604
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0072.png",
+    "round": 2,
+    "frame_id": 72,
+    "theta_deg": 5.0,
+    "position": {
+      "x": 4.9809734904587275,
+      "y": 0.4357787137382908,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.737277336810124,
+      "w": 0.6755902076156604
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0073.png",
+    "round": 2,
+    "frame_id": 73,
+    "theta_deg": 10.0,
+    "position": {
+      "x": 4.92403876506104,
+      "y": 0.8682408883346516,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.766044443118978,
+      "w": 0.6427876096865394
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0074.png",
+    "round": 2,
+    "frame_id": 74,
+    "theta_deg": 14.999999999999998,
+    "position": {
+      "x": 4.8296291314453415,
+      "y": 1.2940952255126037,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.7933533402912352,
+      "w": 0.6087614290087207
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0075.png",
+    "round": 2,
+    "frame_id": 75,
+    "theta_deg": 20.0,
+    "position": {
+      "x": 4.698463103929543,
+      "y": 1.7101007166283435,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8191520442889918,
+      "w": 0.5735764363510462
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0076.png",
+    "round": 2,
+    "frame_id": 76,
+    "theta_deg": 25.0,
+    "position": {
+      "x": 4.531538935183249,
+      "y": 2.1130913087034973,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8433914458128857,
+      "w": 0.5372996083468239
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0077.png",
+    "round": 2,
+    "frame_id": 77,
+    "theta_deg": 29.999999999999996,
+    "position": {
+      "x": 4.330127018922194,
+      "y": 2.4999999999999996,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8660254037844386,
+      "w": 0.5000000000000001
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0078.png",
+    "round": 2,
+    "frame_id": 78,
+    "theta_deg": 35.0,
+    "position": {
+      "x": 4.095760221444959,
+      "y": 2.8678821817552302,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8870108331782217,
+      "w": 0.46174861323503386
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0079.png",
+    "round": 2,
+    "frame_id": 79,
+    "theta_deg": 40.0,
+    "position": {
+      "x": 3.83022221559489,
+      "y": 3.2139380484326963,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9063077870366499,
+      "w": 0.42261826174069944
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0080.png",
+    "round": 2,
+    "frame_id": 80,
+    "theta_deg": 45.0,
+    "position": {
+      "x": 3.5355339059327378,
+      "y": 3.5355339059327373,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9238795325112867,
+      "w": 0.38268343236508984
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0081.png",
+    "round": 2,
+    "frame_id": 81,
+    "theta_deg": 50.0,
+    "position": {
+      "x": 3.2139380484326967,
+      "y": 3.83022221559489,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9396926207859083,
+      "w": 0.3420201433256688
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0082.png",
+    "round": 2,
+    "frame_id": 82,
+    "theta_deg": 54.99999999999999,
+    "position": {
+      "x": 2.8678821817552307,
+      "y": 4.095760221444959,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9537169507482268,
+      "w": 0.3007057995042733
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0083.png",
+    "round": 2,
+    "frame_id": 83,
+    "theta_deg": 59.99999999999999,
+    "position": {
+      "x": 2.5000000000000004,
+      "y": 4.330127018922193,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9659258262890682,
+      "w": 0.25881904510252096
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0084.png",
+    "round": 2,
+    "frame_id": 84,
+    "theta_deg": 65.0,
+    "position": {
+      "x": 2.1130913087034973,
+      "y": 4.531538935183249,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9762960071199334,
+      "w": 0.2164396139381029
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0085.png",
+    "round": 2,
+    "frame_id": 85,
+    "theta_deg": 70.0,
+    "position": {
+      "x": 1.7101007166283442,
+      "y": 4.698463103929542,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.984807753012208,
+      "w": 0.17364817766693041
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0086.png",
+    "round": 2,
+    "frame_id": 86,
+    "theta_deg": 74.99999999999999,
+    "position": {
+      "x": 1.2940952255126048,
+      "y": 4.829629131445341,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9914448613738104,
+      "w": 0.1305261922200517
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0087.png",
+    "round": 2,
+    "frame_id": 87,
+    "theta_deg": 80.0,
+    "position": {
+      "x": 0.8682408883346521,
+      "y": 4.92403876506104,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9961946980917455,
+      "w": 0.08715574274765814
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0088.png",
+    "round": 2,
+    "frame_id": 88,
+    "theta_deg": 85.0,
+    "position": {
+      "x": 0.4357787137382907,
+      "y": 4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9990482215818578,
+      "w": 0.04361938736533601
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0089.png",
+    "round": 2,
+    "frame_id": 89,
+    "theta_deg": 90.0,
+    "position": {
+      "x": 3.061616997868383e-16,
+      "y": 5.0,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 1.0,
+      "w": 6.123233995736766e-17
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0090.png",
+    "round": 2,
+    "frame_id": 90,
+    "theta_deg": 95.0,
+    "position": {
+      "x": -0.4357787137382901,
+      "y": 4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9990482215818578,
+      "w": -0.04361938736533589
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0091.png",
+    "round": 2,
+    "frame_id": 91,
+    "theta_deg": 100.0,
+    "position": {
+      "x": -0.8682408883346515,
+      "y": 4.92403876506104,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9961946980917455,
+      "w": -0.08715574274765801
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0092.png",
+    "round": 2,
+    "frame_id": 92,
+    "theta_deg": 105.00000000000001,
+    "position": {
+      "x": -1.2940952255126041,
+      "y": 4.8296291314453415,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9914448613738104,
+      "w": -0.1305261922200516
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0093.png",
+    "round": 2,
+    "frame_id": 93,
+    "theta_deg": 109.99999999999999,
+    "position": {
+      "x": -1.7101007166283424,
+      "y": 4.698463103929543,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9848077530122081,
+      "w": -0.17364817766693008
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0094.png",
+    "round": 2,
+    "frame_id": 94,
+    "theta_deg": 115.0,
+    "position": {
+      "x": -2.113091308703497,
+      "y": 4.53153893518325,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9762960071199334,
+      "w": -0.2164396139381028
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0095.png",
+    "round": 2,
+    "frame_id": 95,
+    "theta_deg": 119.99999999999999,
+    "position": {
+      "x": -2.499999999999999,
+      "y": 4.330127018922194,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9659258262890683,
+      "w": -0.25881904510252063
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0096.png",
+    "round": 2,
+    "frame_id": 96,
+    "theta_deg": 125.00000000000001,
+    "position": {
+      "x": -2.8678821817552307,
+      "y": 4.095760221444959,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9537169507482269,
+      "w": -0.3007057995042731
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0097.png",
+    "round": 2,
+    "frame_id": 97,
+    "theta_deg": 130.0,
+    "position": {
+      "x": -3.2139380484326967,
+      "y": 3.83022221559489,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9396926207859084,
+      "w": -0.3420201433256687
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0098.png",
+    "round": 2,
+    "frame_id": 98,
+    "theta_deg": 135.0,
+    "position": {
+      "x": -3.5355339059327373,
+      "y": 3.5355339059327378,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.9238795325112867,
+      "w": -0.3826834323650897
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0099.png",
+    "round": 2,
+    "frame_id": 99,
+    "theta_deg": 140.0,
+    "position": {
+      "x": -3.8302222155948895,
+      "y": 3.2139380484326976,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.90630778703665,
+      "w": -0.42261826174069933
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0100.png",
+    "round": 2,
+    "frame_id": 100,
+    "theta_deg": 145.0,
+    "position": {
+      "x": -4.0957602214449595,
+      "y": 2.86788218175523,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8870108331782216,
+      "w": -0.4617486132350342
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0101.png",
+    "round": 2,
+    "frame_id": 101,
+    "theta_deg": 149.99999999999997,
+    "position": {
+      "x": -4.330127018922193,
+      "y": 2.5000000000000018,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8660254037844387,
+      "w": -0.4999999999999998
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0102.png",
+    "round": 2,
+    "frame_id": 102,
+    "theta_deg": 155.0,
+    "position": {
+      "x": -4.531538935183249,
+      "y": 2.1130913087034973,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8433914458128856,
+      "w": -0.537299608346824
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0103.png",
+    "round": 2,
+    "frame_id": 103,
+    "theta_deg": 160.0,
+    "position": {
+      "x": -4.698463103929542,
+      "y": 1.7101007166283444,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.8191520442889917,
+      "w": -0.5735764363510462
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0104.png",
+    "round": 2,
+    "frame_id": 104,
+    "theta_deg": 165.00000000000003,
+    "position": {
+      "x": -4.8296291314453415,
+      "y": 1.2940952255126028,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.7933533402912352,
+      "w": -0.6087614290087207
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0105.png",
+    "round": 2,
+    "frame_id": 105,
+    "theta_deg": 170.0,
+    "position": {
+      "x": -4.92403876506104,
+      "y": 0.8682408883346514,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.766044443118978,
+      "w": -0.6427876096865394
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0106.png",
+    "round": 2,
+    "frame_id": 106,
+    "theta_deg": 175.0,
+    "position": {
+      "x": -4.9809734904587275,
+      "y": 0.43577871373829097,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.7372773368101241,
+      "w": -0.6755902076156602
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0107.png",
+    "round": 2,
+    "frame_id": 107,
+    "theta_deg": 185.0,
+    "position": {
+      "x": -4.9809734904587275,
+      "y": -0.4357787137382897,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6755902076156604,
+      "w": -0.737277336810124
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0108.png",
+    "round": 2,
+    "frame_id": 108,
+    "theta_deg": 185.0,
+    "position": {
+      "x": -4.9809734904587275,
+      "y": -0.4357787137382897,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6755902076156604,
+      "w": -0.737277336810124
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0109.png",
+    "round": 2,
+    "frame_id": 109,
+    "theta_deg": 190.0,
+    "position": {
+      "x": -4.924038765061041,
+      "y": -0.8682408883346502,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6427876096865395,
+      "w": -0.7660444431189779
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0110.png",
+    "round": 2,
+    "frame_id": 110,
+    "theta_deg": 194.99999999999997,
+    "position": {
+      "x": -4.829629131445342,
+      "y": -1.2940952255126017,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.6087614290087209,
+      "w": -0.793353340291235
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0111.png",
+    "round": 2,
+    "frame_id": 111,
+    "theta_deg": 200.0,
+    "position": {
+      "x": -4.698463103929543,
+      "y": -1.7101007166283433,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.5735764363510464,
+      "w": -0.8191520442889916
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0112.png",
+    "round": 2,
+    "frame_id": 112,
+    "theta_deg": 204.99999999999997,
+    "position": {
+      "x": -4.531538935183251,
+      "y": -2.1130913087034946,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.5372996083468241,
+      "w": -0.8433914458128855
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0113.png",
+    "round": 2,
+    "frame_id": 113,
+    "theta_deg": 210.00000000000003,
+    "position": {
+      "x": -4.330127018922193,
+      "y": -2.5000000000000004,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.49999999999999994,
+      "w": -0.8660254037844387
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0114.png",
+    "round": 2,
+    "frame_id": 114,
+    "theta_deg": 219.99999999999997,
+    "position": {
+      "x": -3.8302222155948917,
+      "y": -3.2139380484326945,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.4226182617406999,
+      "w": -0.9063077870366497
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0115.png",
+    "round": 2,
+    "frame_id": 115,
+    "theta_deg": 225.0,
+    "position": {
+      "x": -3.5355339059327386,
+      "y": -3.5355339059327373,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3826834323650899,
+      "w": -0.9238795325112867
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0116.png",
+    "round": 2,
+    "frame_id": 116,
+    "theta_deg": 225.0,
+    "position": {
+      "x": -3.5355339059327386,
+      "y": -3.5355339059327373,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3826834323650899,
+      "w": -0.9238795325112867
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0117.png",
+    "round": 2,
+    "frame_id": 117,
+    "theta_deg": 230.0,
+    "position": {
+      "x": -3.2139380484326976,
+      "y": -3.8302222155948895,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3420201433256689,
+      "w": -0.9396926207859083
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0118.png",
+    "round": 2,
+    "frame_id": 118,
+    "theta_deg": 235.00000000000003,
+    "position": {
+      "x": -2.8678821817552285,
+      "y": -4.09576022144496,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.3007057995042729,
+      "w": -0.953716950748227
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0119.png",
+    "round": 2,
+    "frame_id": 119,
+    "theta_deg": 239.99999999999997,
+    "position": {
+      "x": -2.500000000000002,
+      "y": -4.330127018922192,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.258819045102521,
+      "w": -0.9659258262890682
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0120.png",
+    "round": 2,
+    "frame_id": 120,
+    "theta_deg": 244.99999999999997,
+    "position": {
+      "x": -2.1130913087035,
+      "y": -4.5315389351832485,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.21643961393810318,
+      "w": -0.9762960071199333
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0121.png",
+    "round": 2,
+    "frame_id": 121,
+    "theta_deg": 255.00000000000003,
+    "position": {
+      "x": -1.2940952255126033,
+      "y": -4.8296291314453415,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.13052619222005157,
+      "w": -0.9914448613738104
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0122.png",
+    "round": 2,
+    "frame_id": 122,
+    "theta_deg": 255.00000000000003,
+    "position": {
+      "x": -1.2940952255126033,
+      "y": -4.8296291314453415,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.13052619222005157,
+      "w": -0.9914448613738104
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0123.png",
+    "round": 2,
+    "frame_id": 123,
+    "theta_deg": 260.0,
+    "position": {
+      "x": -0.8682408883346516,
+      "y": -4.92403876506104,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0871557427476582,
+      "w": -0.9961946980917455
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0124.png",
+    "round": 2,
+    "frame_id": 124,
+    "theta_deg": 265.0,
+    "position": {
+      "x": -0.43577871373829125,
+      "y": -4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.04361938736533607,
+      "w": -0.9990482215818578
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0125.png",
+    "round": 2,
+    "frame_id": 125,
+    "theta_deg": 275.0,
+    "position": {
+      "x": 0.43577871373828947,
+      "y": -4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.04361938736533583,
+      "w": -0.9990482215818578
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0126.png",
+    "round": 2,
+    "frame_id": 126,
+    "theta_deg": 275.0,
+    "position": {
+      "x": 0.43577871373828947,
+      "y": -4.9809734904587275,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.04361938736533583,
+      "w": -0.9990482215818578
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0127.png",
+    "round": 2,
+    "frame_id": 127,
+    "theta_deg": 280.0,
+    "position": {
+      "x": 0.8682408883346499,
+      "y": -4.924038765061041,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.08715574274765794,
+      "w": -0.9961946980917455
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0128.png",
+    "round": 2,
+    "frame_id": 128,
+    "theta_deg": 285.0,
+    "position": {
+      "x": 1.2940952255126015,
+      "y": -4.829629131445342,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.13052619222005132,
+      "w": -0.9914448613738105
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0129.png",
+    "round": 2,
+    "frame_id": 129,
+    "theta_deg": 290.0,
+    "position": {
+      "x": 1.7101007166283448,
+      "y": -4.698463103929542,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.17364817766693047,
+      "w": -0.984807753012208
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0130.png",
+    "round": 2,
+    "frame_id": 130,
+    "theta_deg": 294.99999999999994,
+    "position": {
+      "x": 2.113091308703494,
+      "y": -4.531538935183251,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.21643961393810252,
+      "w": -0.9762960071199335
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0131.png",
+    "round": 2,
+    "frame_id": 131,
+    "theta_deg": 299.99999999999994,
+    "position": {
+      "x": 2.4999999999999964,
+      "y": -4.330127018922195,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.25881904510252035,
+      "w": -0.9659258262890684
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0132.png",
+    "round": 2,
+    "frame_id": 132,
+    "theta_deg": 305.0,
+    "position": {
+      "x": 2.8678821817552302,
+      "y": -4.095760221444959,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.30070579950427306,
+      "w": -0.9537169507482269
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0133.png",
+    "round": 2,
+    "frame_id": 133,
+    "theta_deg": 310.0,
+    "position": {
+      "x": 3.2139380484326963,
+      "y": -3.8302222155948904,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.34202014332566866,
+      "w": -0.9396926207859084
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0134.png",
+    "round": 2,
+    "frame_id": 134,
+    "theta_deg": 315.0,
+    "position": {
+      "x": 3.535533905932737,
+      "y": -3.5355339059327386,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.38268343236508967,
+      "w": -0.9238795325112868
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0135.png",
+    "round": 2,
+    "frame_id": 135,
+    "theta_deg": 320.0,
+    "position": {
+      "x": 3.830222215594889,
+      "y": -3.213938048432698,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.4226182617406993,
+      "w": -0.90630778703665
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0136.png",
+    "round": 2,
+    "frame_id": 136,
+    "theta_deg": 325.0,
+    "position": {
+      "x": 4.095760221444958,
+      "y": -2.8678821817552325,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.46174861323503374,
+      "w": -0.8870108331782218
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0137.png",
+    "round": 2,
+    "frame_id": 137,
+    "theta_deg": 330.00000000000006,
+    "position": {
+      "x": 4.3301270189221945,
+      "y": -2.4999999999999982,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.5000000000000001,
+      "w": -0.8660254037844386
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0138.png",
+    "round": 2,
+    "frame_id": 138,
+    "theta_deg": 335.0,
+    "position": {
+      "x": 4.5315389351832485,
+      "y": -2.1130913087035,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.5372996083468236,
+      "w": -0.8433914458128858
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0139.png",
+    "round": 2,
+    "frame_id": 139,
+    "theta_deg": 340.0,
+    "position": {
+      "x": 4.698463103929543,
+      "y": -1.710100716628343,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.5735764363510462,
+      "w": -0.8191520442889918
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0140.png",
+    "round": 2,
+    "frame_id": 140,
+    "theta_deg": 345.0,
+    "position": {
+      "x": 4.8296291314453415,
+      "y": -1.2940952255126035,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.6087614290087207,
+      "w": -0.7933533402912352
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  },
+  {
+    "file_path": "images/frame_r2_0141.png",
+    "round": 2,
+    "frame_id": 141,
+    "theta_deg": 350.0,
+    "position": {
+      "x": 4.92403876506104,
+      "y": -0.868240888334652,
+      "z": 0.5
+    },
+    "orientation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.6427876096865393,
+      "w": -0.766044443118978
+    },
+    "radius_from_origin": 5.0,
+    "_source": "GT_teleport"
+  }
+]

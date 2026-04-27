@@ -1,0 +1,17 @@
+{
+  "scene": "medium",
+  "timestamp": "2026-04-05T18:58:07.143438",
+  "success_count": 1,
+  "fail_count": 0,
+  "success_rate": 1.0,
+  "avg_steps": 434.4,
+  "avg_smoothness": 0.0327,
+  "quality_pass": {
+    "success_rate": true,
+    "avg_steps": false,
+    "smoothness": true
+  },
+  "success_dist_physical_m": 2.5,
+  "h5_path": "/home/ubuntu/Robotics/my_scripts/../data/expert_trajs_medium.h5",
+  "json_path": "/home/ubuntu/Robotics/my_scripts/../data/action_trace_expert_medium.json"
+}

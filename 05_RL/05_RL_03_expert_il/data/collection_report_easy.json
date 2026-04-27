@@ -1,0 +1,17 @@
+{
+  "scene": "easy",
+  "timestamp": "2026-04-05T15:16:41.493813",
+  "success_count": 1,
+  "fail_count": 0,
+  "success_rate": 1.0,
+  "avg_steps": 238.8,
+  "avg_smoothness": 0.0133,
+  "quality_pass": {
+    "success_rate": true,
+    "avg_steps": true,
+    "smoothness": true
+  },
+  "success_dist_physical_m": 2.5,
+  "h5_path": "/home/ubuntu/Robotics/my_scripts/../data/expert_trajs_easy.h5",
+  "json_path": "/home/ubuntu/Robotics/my_scripts/../data/action_trace_expert_easy.json"
+}

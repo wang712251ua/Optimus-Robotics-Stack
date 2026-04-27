@@ -1,0 +1,1298 @@
+[
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8822,
+    "rank": 2,
+    "advantage": 0.5817,
+    "episode_return": 96.5465,
+    "episode_length": 704,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -1.1941,
+    "rank": 4,
+    "advantage": -1.7319,
+    "episode_return": -4681.8501,
+    "episode_length": 2001,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.9004,
+    "rank": 1,
+    "advantage": 0.592,
+    "episode_return": 101.4724,
+    "episode_length": 532,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": 2.8408,
+    "rank": 3,
+    "advantage": 0.5582,
+    "episode_return": 54.6822,
+    "episode_length": 1035,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000006",
+    "score": -1.2,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -4711.7245,
+    "episode_length": 2001,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000007",
+    "score": 2.8854,
+    "rank": 2,
+    "advantage": 0.5758,
+    "episode_return": 45.2841,
+    "episode_length": 570,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000008",
+    "score": 2.8698,
+    "rank": 3,
+    "advantage": 0.5669,
+    "episode_return": 106.9479,
+    "episode_length": 849,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000009",
+    "score": 2.9093,
+    "rank": 1,
+    "advantage": 0.5893,
+    "episode_return": 190.5535,
+    "episode_length": 619,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000010",
+    "score": 2.8951,
+    "rank": 3,
+    "advantage": -0.1892,
+    "episode_return": 124.4698,
+    "episode_length": 630,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000011",
+    "score": 2.9017,
+    "rank": 2,
+    "advantage": 0.7098,
+    "episode_return": 118.829,
+    "episode_length": 553,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000012",
+    "score": 2.904,
+    "rank": 1,
+    "advantage": 1.029,
+    "episode_return": 148.2765,
+    "episode_length": 588,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000013",
+    "score": 2.8852,
+    "rank": 4,
+    "advantage": -1.5497,
+    "episode_return": 101.466,
+    "episode_length": 684,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8087,
+    "rank": 4,
+    "advantage": -1.4041,
+    "episode_return": 75.3428,
+    "episode_length": 1397,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": 2.844,
+    "rank": 3,
+    "advantage": -0.4858,
+    "episode_return": 46.9804,
+    "episode_length": 988,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.8968,
+    "rank": 2,
+    "advantage": 0.8885,
+    "episode_return": 118.0933,
+    "episode_length": 601,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": 2.9011,
+    "rank": 1,
+    "advantage": 1.0015,
+    "episode_return": 115.7729,
+    "episode_length": 553,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000006",
+    "score": 2.9001,
+    "rank": 2,
+    "advantage": 0.916,
+    "episode_return": 151.3084,
+    "episode_length": 633,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000007",
+    "score": 2.9018,
+    "rank": 1,
+    "advantage": 1.0046,
+    "episode_return": 125.6783,
+    "episode_length": 566,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000008",
+    "score": 2.873,
+    "rank": 3,
+    "advantage": -0.5682,
+    "episode_return": 115.3304,
+    "episode_length": 833,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000009",
+    "score": 2.8587,
+    "rank": 4,
+    "advantage": -1.3524,
+    "episode_return": 98.0078,
+    "episode_length": 942,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000010",
+    "score": 2.8996,
+    "rank": 2,
+    "advantage": 0.5792,
+    "episode_return": 122.2925,
+    "episode_length": 581,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000011",
+    "score": 2.9008,
+    "rank": 1,
+    "advantage": 0.58,
+    "episode_return": 108.2967,
+    "episode_length": 541,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000012",
+    "score": -1.0054,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -3729.3126,
+    "episode_length": 2001,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000013",
+    "score": 2.8887,
+    "rank": 3,
+    "advantage": 0.5728,
+    "episode_return": 35.2993,
+    "episode_length": 517,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8524,
+    "rank": 1,
+    "advantage": 1.7319,
+    "episode_return": 336.0561,
+    "episode_length": 1477,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -0.1158,
+    "rank": 3,
+    "advantage": -0.5775,
+    "episode_return": -12.712,
+    "episode_length": 467,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": -0.1357,
+    "rank": 4,
+    "advantage": -0.593,
+    "episode_return": -29.5025,
+    "episode_length": 633,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": -0.095,
+    "rank": 2,
+    "advantage": -0.5614,
+    "episode_return": -22.1868,
+    "episode_length": 240,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000006",
+    "score": 2.916,
+    "rank": 2,
+    "advantage": 0.9991,
+    "episode_return": 115.2062,
+    "episode_length": 403,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000007",
+    "score": -0.0838,
+    "rank": 3,
+    "advantage": -0.9934,
+    "episode_return": 0.114,
+    "episode_length": 173,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000008",
+    "score": 2.9186,
+    "rank": 1,
+    "advantage": 1.0008,
+    "episode_return": 118.1565,
+    "episode_length": 383,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000009",
+    "score": -0.1038,
+    "rank": 4,
+    "advantage": -1.0066,
+    "episode_return": -27.2566,
+    "episode_length": 318,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000010",
+    "score": -0.1398,
+    "rank": 3,
+    "advantage": -0.6072,
+    "episode_return": 229.7969,
+    "episode_length": 1188,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000011",
+    "score": -0.0963,
+    "rank": 1,
+    "advantage": 1.0142,
+    "episode_return": 15.0375,
+    "episode_length": 327,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000012",
+    "score": -0.1591,
+    "rank": 4,
+    "advantage": -1.326,
+    "episode_return": -22.9594,
+    "episode_length": 880,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000013",
+    "score": -0.0988,
+    "rank": 2,
+    "advantage": 0.919,
+    "episode_return": 9.7045,
+    "episode_length": 342,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": -0.1725,
+    "rank": 4,
+    "advantage": -0.6053,
+    "episode_return": -75.1193,
+    "episode_length": 911,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -0.1412,
+    "rank": 3,
+    "advantage": -0.5811,
+    "episode_return": -50.1505,
+    "episode_length": 647,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": -0.0948,
+    "rank": 2,
+    "advantage": -0.5453,
+    "episode_return": -29.4051,
+    "episode_length": 224,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": 2.8519,
+    "rank": 1,
+    "advantage": 1.7317,
+    "episode_return": 73.0576,
+    "episode_length": 960,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000006",
+    "score": 2.896,
+    "rank": 1,
+    "advantage": 0.5853,
+    "episode_return": 108.7055,
+    "episode_length": 590,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000007",
+    "score": 2.8884,
+    "rank": 2,
+    "advantage": 0.5794,
+    "episode_return": 102.748,
+    "episode_length": 654,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000008",
+    "score": -0.0787,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -1.892,
+    "episode_length": 118,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000009",
+    "score": 2.873,
+    "rank": 3,
+    "advantage": 0.5674,
+    "episode_return": 96.6359,
+    "episode_length": 796,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000010",
+    "score": 2.8917,
+    "rank": 3,
+    "advantage": 0.2381,
+    "episode_return": 111.5342,
+    "episode_length": 639,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000011",
+    "score": 2.859,
+    "rank": 4,
+    "advantage": -1.6966,
+    "episode_return": 94.2377,
+    "episode_length": 931,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000012",
+    "score": 2.9003,
+    "rank": 1,
+    "advantage": 0.754,
+    "episode_return": 128.6854,
+    "episode_length": 586,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000013",
+    "score": 2.8995,
+    "rank": 2,
+    "advantage": 0.7045,
+    "episode_return": 129.5183,
+    "episode_length": 596,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8491,
+    "rank": 3,
+    "advantage": 0.5519,
+    "episode_return": 80.4145,
+    "episode_length": 1003,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": 2.8996,
+    "rank": 1,
+    "advantage": 0.5912,
+    "episode_return": 100.0034,
+    "episode_length": 537,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.8963,
+    "rank": 2,
+    "advantage": 0.5887,
+    "episode_return": 107.2776,
+    "episode_length": 584,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": -0.0804,
+    "rank": 4,
+    "advantage": -1.7318,
+    "episode_return": -6.029,
+    "episode_length": 126,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000010",
+    "score": -0.1077,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -31.9676,
+    "episode_length": 348,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000011",
+    "score": 2.9207,
+    "rank": 1,
+    "advantage": 0.58,
+    "episode_return": 146.5584,
+    "episode_length": 418,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000012",
+    "score": 2.914,
+    "rank": 3,
+    "advantage": 0.5749,
+    "episode_return": 140.608,
+    "episode_length": 473,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000013",
+    "score": 2.917,
+    "rank": 2,
+    "advantage": 0.5772,
+    "episode_return": 124.5357,
+    "episode_length": 411,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000006",
+    "score": 2.9001,
+    "rank": 3,
+    "advantage": -0.7266,
+    "episode_return": 121.7585,
+    "episode_length": 575,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000007",
+    "score": 2.8969,
+    "rank": 4,
+    "advantage": -1.2265,
+    "episode_return": 109.9687,
+    "episode_length": 583,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000008",
+    "score": 2.9118,
+    "rank": 1,
+    "advantage": 1.1503,
+    "episode_return": 147.8823,
+    "episode_length": 509,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000009",
+    "score": 2.9097,
+    "rank": 2,
+    "advantage": 0.8028,
+    "episode_return": 126.2858,
+    "episode_length": 488,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.9029,
+    "rank": 2,
+    "advantage": 0.9994,
+    "episode_return": 100.0658,
+    "episode_length": 504,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -0.1082,
+    "rank": 3,
+    "advantage": -0.9941,
+    "episode_return": -6.8181,
+    "episode_length": 403,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.9046,
+    "rank": 1,
+    "advantage": 1.0006,
+    "episode_return": 110.5445,
+    "episode_length": 507,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": -0.1261,
+    "rank": 4,
+    "advantage": -1.0059,
+    "episode_return": -31.2042,
+    "episode_length": 534,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000010",
+    "score": 2.8975,
+    "rank": 3,
+    "advantage": -0.1235,
+    "episode_return": 100.9909,
+    "episode_length": 560,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000011",
+    "score": 2.8819,
+    "rank": 4,
+    "advantage": -1.5237,
+    "episode_return": 86.1412,
+    "episode_length": 686,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000012",
+    "score": 2.9036,
+    "rank": 2,
+    "advantage": 0.4321,
+    "episode_return": 108.9054,
+    "episode_length": 514,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000013",
+    "score": 2.9123,
+    "rank": 1,
+    "advantage": 1.2151,
+    "episode_return": 114.9167,
+    "episode_length": 439,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000006",
+    "score": 2.8986,
+    "rank": 1,
+    "advantage": 0.8183,
+    "episode_return": 116.3789,
+    "episode_length": 579,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000007",
+    "score": 2.8945,
+    "rank": 3,
+    "advantage": 0.0189,
+    "episode_return": 106.8065,
+    "episode_length": 601,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000008",
+    "score": 2.8985,
+    "rank": 2,
+    "advantage": 0.802,
+    "episode_return": 131.598,
+    "episode_length": 610,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000009",
+    "score": 2.886,
+    "rank": 4,
+    "advantage": -1.6392,
+    "episode_return": 105.8025,
+    "episode_length": 684,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": null,
+      "preference_rank": null,
+      "reward_patch": null
+    }
+  }
+]
