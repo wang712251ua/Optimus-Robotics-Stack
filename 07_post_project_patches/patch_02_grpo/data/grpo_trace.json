@@ -1,0 +1,1298 @@
+[
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8822,
+    "rank": 2,
+    "advantage": 0.5817,
+    "episode_return": 96.5465,
+    "episode_length": 704,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.82,
+      "preference_rank": 2,
+      "reward_patch": "Successful collision-free navigation with moderate efficiency, but uses 704 steps with below-average progress rate of 0.0211m/step."
+    }
+  },
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -1.1941,
+    "rank": 4,
+    "advantage": -1.7319,
+    "episode_return": -4681.8501,
+    "episode_length": 2001,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Failed trajectory with collision occurring after 2001 steps, extremely poor progress rate of 0.0044m/step despite getting closest to goal at 7.81m away."
+    }
+  },
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.9004,
+    "rank": 1,
+    "advantage": 0.592,
+    "episode_return": 101.4724,
+    "episode_length": 532,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.93,
+      "preference_rank": 1,
+      "reward_patch": "Best overall performance: successful collision-free completion in fewest steps (532) with highest progress rate (0.0279m/step) and smoothest path (turning_ratio=0.752)."
+    }
+  },
+  {
+    "group_id": "g0000",
+    "batch": "batch001",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": 2.8408,
+    "rank": 3,
+    "advantage": 0.5582,
+    "episode_return": 54.6822,
+    "episode_length": 1035,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.68,
+      "preference_rank": 3,
+      "reward_patch": "Successful collision-free navigation but least efficient with highest avg_dist_to_goal (12.15m), slowest progress rate (0.0143m/step), and highest step count (1035)."
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000006",
+    "score": -1.2,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -4711.7245,
+    "episode_length": 2001,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Failed trajectory with collision and extremely poor progress rate (0.0042m/step), making it the worst performer despite getting within 9.27m of goal."
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000007",
+    "score": 2.8854,
+    "rank": 2,
+    "advantage": 0.5758,
+    "episode_return": 45.2841,
+    "episode_length": 570,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.95,
+      "preference_rank": 1,
+      "reward_patch": "Best overall performance: successful navigation in fewest steps (570), highest progress rate (0.0289m/step), and cleanest path with minimal turning (0.772 ratio)."
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000008",
+    "score": 2.8698,
+    "rank": 3,
+    "advantage": 0.5669,
+    "episode_return": 106.9479,
+    "episode_length": 849,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.78,
+      "preference_rank": 3,
+      "reward_patch": "Successful but inefficient navigation requiring 49% more steps than trajectory 1, with lower progress rate (0.0194m/step) and slightly higher turning ratio (0.796)."
+    }
+  },
+  {
+    "group_id": "g0001",
+    "batch": "batch001",
+    "scene_id": "level99_seed207",
+    "ep_key": "ep_000009",
+    "score": 2.9093,
+    "rank": 1,
+    "advantage": 0.5893,
+    "episode_return": 190.5535,
+    "episode_length": 619,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 2,
+      "reward_patch": "Successful with good efficiency (619 steps, 0.0266m/step progress), slightly slower than trajectory 1 but maintains similar smoothness (0.772 turning ratio)."
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000010",
+    "score": 2.8951,
+    "rank": 3,
+    "advantage": -0.1892,
+    "episode_return": 124.4698,
+    "episode_length": 630,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.82,
+      "preference_rank": 3,
+      "reward_patch": "Successful collision-free navigation with moderate efficiency; slower progress rate (0.0238m/step) and higher step count (630) indicate less optimized path despite good directness (0.779 turning ratio)."
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000011",
+    "score": 2.9017,
+    "rank": 2,
+    "advantage": 0.7098,
+    "episode_return": 118.829,
+    "episode_length": 553,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.93,
+      "preference_rank": 1,
+      "reward_patch": "Best overall performance with highest progress rate (0.0271m/step), fewest steps (553), and lowest average distance to goal (9.53m) while maintaining smooth turning and successful collision-free navigation."
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000012",
+    "score": 2.904,
+    "rank": 1,
+    "advantage": 1.029,
+    "episode_return": 148.2765,
+    "episode_length": 588,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.87,
+      "preference_rank": 2,
+      "reward_patch": "Strong second-place trajectory with lowest average distance to goal (9.01m), good progress rate (0.0255m/step), and moderate step efficiency, though turning ratio slightly higher suggests minor path smoothness trade-off."
+    }
+  },
+  {
+    "group_id": "g0002",
+    "batch": "batch001",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000013",
+    "score": 2.8852,
+    "rank": 4,
+    "advantage": -1.5497,
+    "episode_return": 101.466,
+    "episode_length": 684,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.73,
+      "preference_rank": 4,
+      "reward_patch": "Least efficient trajectory with slowest progress rate (0.0219m/step), highest step count (684), and poorest goal-directed movement despite successful completion and lowest turning ratio."
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8087,
+    "rank": 4,
+    "advantage": -1.4041,
+    "episode_return": 75.3428,
+    "episode_length": 1397,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.72,
+      "preference_rank": 4,
+      "reward_patch": "Successful navigation but significantly inefficient with 1397 steps, lowest progress_rate (0.0106m/step), and highest turning_ratio (0.78), indicating excessive backtracking and sharp turns."
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": 2.844,
+    "rank": 3,
+    "advantage": -0.4858,
+    "episode_return": 46.9804,
+    "episode_length": 988,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.81,
+      "preference_rank": 3,
+      "reward_patch": "Successful with moderate efficiency at 988 steps and decent progress_rate (0.015m/step), but takes notably more steps than trajectories 2 and 3 despite similar obstacle avoidance quality."
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.8968,
+    "rank": 2,
+    "advantage": 0.8885,
+    "episode_return": 118.0933,
+    "episode_length": 601,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.89,
+      "preference_rank": 2,
+      "reward_patch": "Highly efficient with 601 steps, strong progress_rate (0.0247m/step), lowest avg_dist_to_goal (10.62m), and smooth path with low turning_ratio (0.745)."
+    }
+  },
+  {
+    "group_id": "g0003",
+    "batch": "batch002",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": 2.9011,
+    "rank": 1,
+    "advantage": 1.0015,
+    "episode_return": 115.7729,
+    "episode_length": 553,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.93,
+      "preference_rank": 1,
+      "reward_patch": "Best overall performance with fewest steps (553), highest progress_rate (0.0268m/step), lowest avg_dist_to_goal (10.11m), and smooth trajectory—represents optimal path efficiency."
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000006",
+    "score": 2.9001,
+    "rank": 2,
+    "advantage": 0.916,
+    "episode_return": 151.3084,
+    "episode_length": 633,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.82,
+      "preference_rank": 2,
+      "reward_patch": "Successful collision-free navigation with moderate efficiency; acceptable progress rate of 0.0232m/step but requires 633 steps with slightly elevated turning ratio of 0.76."
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000007",
+    "score": 2.9018,
+    "rank": 1,
+    "advantage": 1.0046,
+    "episode_return": 125.6783,
+    "episode_length": 566,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.91,
+      "preference_rank": 1,
+      "reward_patch": "Best overall performance combining successful goal reach with highest progress rate (0.026m/step), fewest steps (566), and lowest average distance to goal (8.76m)."
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000008",
+    "score": 2.873,
+    "rank": 3,
+    "advantage": -0.5682,
+    "episode_return": 115.3304,
+    "episode_length": 833,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.68,
+      "preference_rank": 3,
+      "reward_patch": "Successfully reached goal but significantly inefficient with 833 steps, lowest progress rate (0.0177m/step), indicating wandering behavior despite achieving closest average distance to goal (8.58m)."
+    }
+  },
+  {
+    "group_id": "g0004",
+    "batch": "batch002",
+    "scene_id": "level99_seed28",
+    "ep_key": "ep_000009",
+    "score": 2.8587,
+    "rank": 4,
+    "advantage": -1.3524,
+    "episode_return": 98.0078,
+    "episode_length": 942,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.58,
+      "preference_rank": 4,
+      "reward_patch": "Poorest efficiency with 942 steps and lowest progress rate (0.0156m/step), representing a highly circuitous path despite successful goal reach and minimal collision risk."
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000010",
+    "score": 2.8996,
+    "rank": 2,
+    "advantage": 0.5792,
+    "episode_return": 122.2925,
+    "episode_length": 581,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.82,
+      "preference_rank": 2,
+      "reward_patch": "Successful collision-free navigation with good progress rate, but requires more steps than optimal due to moderate turning ratio and higher step count."
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000011",
+    "score": 2.9008,
+    "rank": 1,
+    "advantage": 0.58,
+    "episode_return": 108.2967,
+    "episode_length": 541,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.9,
+      "preference_rank": 1,
+      "reward_patch": "Best overall performance with successful goal reach, fewest steps among successful trajectories, highest progress rate, and lowest average distance to goal."
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000012",
+    "score": -1.0054,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -3729.3126,
+    "episode_length": 2001,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Complete failure due to collision after excessive steps with minimal progress, demonstrating severe path planning breakdown despite reaching closer approach distances."
+    }
+  },
+  {
+    "group_id": "g0005",
+    "batch": "batch002",
+    "scene_id": "level99_seed375",
+    "ep_key": "ep_000013",
+    "score": 2.8887,
+    "rank": 3,
+    "advantage": 0.5728,
+    "episode_return": 35.2993,
+    "episode_length": 517,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 3,
+      "reward_patch": "Excellent efficiency with fastest progress rate and fewest steps, but slightly higher turning ratio and marginally higher average distance to goal compared to trajectory 1."
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8524,
+    "rank": 1,
+    "advantage": 1.7319,
+    "episode_return": 336.0561,
+    "episode_length": 1477,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.92,
+      "preference_rank": 1,
+      "reward_patch": "Only successful trajectory with no collision, achieving target within success zone (2.52m closest approach) despite high step count, demonstrating reliable goal-reaching capability."
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -0.1158,
+    "rank": 3,
+    "advantage": -0.5775,
+    "episode_return": -12.712,
+    "episode_length": 467,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.38,
+      "preference_rank": 2,
+      "reward_patch": "Collision occurred early with fastest progress rate (0.0175m/step) and highest turning ratio (0.79), indicating aggressive but unsafe navigation that failed to reach target."
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": -0.1357,
+    "rank": 4,
+    "advantage": -0.593,
+    "episode_return": -29.5025,
+    "episode_length": 633,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.28,
+      "preference_rank": 3,
+      "reward_patch": "Collision with moderate step count and slowest progress rate (0.0127m/step), never approaching target closely (7.39m), showing inefficient and unsafe trajectory planning."
+    }
+  },
+  {
+    "group_id": "g0006",
+    "batch": "batch003",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": -0.095,
+    "rank": 2,
+    "advantage": -0.5614,
+    "episode_return": -22.1868,
+    "episode_length": 240,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.12,
+      "preference_rank": 4,
+      "reward_patch": "Collision with minimal steps and extremely poor progress (0.0079m/step), never approaching target (14.46m closest), indicating trajectory failure almost immediately with no meaningful progress."
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000006",
+    "score": 2.916,
+    "rank": 2,
+    "advantage": 0.9991,
+    "episode_return": 115.2062,
+    "episode_length": 403,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 1,
+      "reward_patch": "Successfully reached target with no collision, good progress rate (0.0351m/step), and reasonable turning ratio (0.749), though required more steps than trajectory 2."
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000007",
+    "score": -0.0838,
+    "rank": 3,
+    "advantage": -0.9934,
+    "episode_return": 0.114,
+    "episode_length": 173,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Failed to reach target with collision occurring early, achieving only 11.34m closest approach and lowest progress rate (0.0306m/step), indicating poor obstacle avoidance and navigation."
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000008",
+    "score": 2.9186,
+    "rank": 1,
+    "advantage": 1.0008,
+    "episode_return": 118.1565,
+    "episode_length": 383,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.91,
+      "preference_rank": 2,
+      "reward_patch": "Successfully reached target with no collision, highest progress rate (0.0368m/step), and fewest steps (383), but slightly higher turning ratio (0.781) and marginally worse avg distance to goal than trajectory 0."
+    }
+  },
+  {
+    "group_id": "g0007",
+    "batch": "batch003",
+    "scene_id": "level99_seed236",
+    "ep_key": "ep_000009",
+    "score": -0.1038,
+    "rank": 4,
+    "advantage": -1.0066,
+    "episode_return": -27.2566,
+    "episode_length": 318,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.08,
+      "preference_rank": 3,
+      "reward_patch": "Failed to reach target with collision occurring, extremely poor progress rate (0.0075m/step) indicating severe navigation inefficiency despite more steps than trajectory 1."
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000010",
+    "score": -0.1398,
+    "rank": 3,
+    "advantage": -0.6072,
+    "episode_return": 229.7969,
+    "episode_length": 1188,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.52,
+      "preference_rank": 2,
+      "reward_patch": "Achieved closest approach to target (4.33m) but extremely inefficient with 1188 steps and very low progress rate (0.0115m/step), indicating excessive wandering despite being near goal."
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000011",
+    "score": -0.0963,
+    "rank": 1,
+    "advantage": 1.0142,
+    "episode_return": 15.0375,
+    "episode_length": 327,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.68,
+      "preference_rank": 1,
+      "reward_patch": "Most efficient path with highest progress rate (0.0339m/step) and fewest steps (327), though closest approach (8.31m) was not particularly near the target."
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000012",
+    "score": -0.1591,
+    "rank": 4,
+    "advantage": -1.326,
+    "episode_return": -22.9594,
+    "episode_length": 880,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.48,
+      "preference_rank": 3,
+      "reward_patch": "Moderate closest approach (6.71m) but inefficient execution with 880 steps and low progress rate (0.0139m/step), suggesting poor navigation strategy."
+    }
+  },
+  {
+    "group_id": "g0008",
+    "batch": "batch003",
+    "scene_id": "level99_seed471",
+    "ep_key": "ep_000013",
+    "score": -0.0988,
+    "rank": 2,
+    "advantage": 0.919,
+    "episode_return": 9.7045,
+    "episode_length": 342,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.62,
+      "preference_rank": 4,
+      "reward_patch": "Similar efficiency to trajectory 1 with 342 steps and decent progress rate (0.0304m/step), but farthest from target overall (13.94m avg distance, 9.05m closest approach)."
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": -0.1725,
+    "rank": 4,
+    "advantage": -0.6053,
+    "episode_return": -75.1193,
+    "episode_length": 911,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 3,
+      "reward_patch": "Failed with collision after 911 steps; extremely poor progress rate (0.0047m/step) and high turning ratio (0.775) indicate inefficient, meandering path that never approached goal effectively."
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -0.1412,
+    "rank": 3,
+    "advantage": -0.5811,
+    "episode_return": -50.1505,
+    "episode_length": 647,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.18,
+      "preference_rank": 2,
+      "reward_patch": "Failed with collision after 647 steps; slightly better progress rate than [0] but still very low (0.0057m/step) and comparable turning ratio (0.759), suggesting limited forward progress and excessive course corrections."
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": -0.0948,
+    "rank": 2,
+    "advantage": -0.5453,
+    "episode_return": -29.4051,
+    "episode_length": 224,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.12,
+      "preference_rank": 4,
+      "reward_patch": "Failed with collision after only 224 steps; worst progress rate (0.0017m/step) and highest turning ratio (0.799) indicate severe struggle with navigation, achieving closest approach of 14.66m without meaningful goal progress."
+    }
+  },
+  {
+    "group_id": "g0009",
+    "batch": "batch004",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": 2.8519,
+    "rank": 1,
+    "advantage": 1.7317,
+    "episode_return": 73.0576,
+    "episode_length": 960,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.95,
+      "preference_rank": 1,
+      "reward_patch": "Successfully reached target with no collision; strong progress rate (0.0154m/step) and closest approach of 2.51m demonstrate effective goal-directed navigation with acceptable path smoothness (turning_ratio 0.78) despite higher step count."
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000006",
+    "score": 2.896,
+    "rank": 1,
+    "advantage": 0.5853,
+    "episode_return": 108.7055,
+    "episode_length": 590,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.92,
+      "preference_rank": 1,
+      "reward_patch": "Successfully reached target with collision-free navigation, achieving the best efficiency metrics with highest progress_rate (0.0286m/step) and fewest steps (590) among successful trajectories."
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000007",
+    "score": 2.8884,
+    "rank": 2,
+    "advantage": 0.5794,
+    "episode_return": 102.748,
+    "episode_length": 654,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.85,
+      "preference_rank": 2,
+      "reward_patch": "Successfully reached target with collision-free navigation and excellent smoothness (lowest turning_ratio 0.749), but took 64 extra steps and showed slightly lower progress rate than trajectory 0."
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000008",
+    "score": -0.0787,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -1.892,
+    "episode_length": 118,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Failed trajectory with collision occurring after only 118 steps, indicating poor obstacle avoidance despite adequate progress rate."
+    }
+  },
+  {
+    "group_id": "g0010",
+    "batch": "batch004",
+    "scene_id": "level99_seed613",
+    "ep_key": "ep_000009",
+    "score": 2.873,
+    "rank": 3,
+    "advantage": 0.5674,
+    "episode_return": 96.6359,
+    "episode_length": 796,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.78,
+      "preference_rank": 3,
+      "reward_patch": "Successfully reached target with collision-free navigation and lowest average distance to goal (12.29m), but required 796 steps with the lowest progress rate (0.0212m/step), indicating inefficient path planning."
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000010",
+    "score": 2.8917,
+    "rank": 3,
+    "advantage": 0.2381,
+    "episode_return": 111.5342,
+    "episode_length": 639,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 1,
+      "reward_patch": "Excellent efficiency with fewest steps (639), highest progress rate (0.0273m/step), and smoothest path (turning_ratio=0.729) while maintaining safe navigation and reaching target."
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000011",
+    "score": 2.859,
+    "rank": 4,
+    "advantage": -1.6966,
+    "episode_return": 94.2377,
+    "episode_length": 931,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.68,
+      "preference_rank": 4,
+      "reward_patch": "Least efficient trajectory with most steps (931), lowest progress rate (0.0188m/step), and highest turning ratio (0.766), indicating excessive steering corrections despite successful navigation."
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000012",
+    "score": 2.9003,
+    "rank": 1,
+    "advantage": 0.754,
+    "episode_return": 128.6854,
+    "episode_length": 586,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.89,
+      "preference_rank": 2,
+      "reward_patch": "Competitive efficiency with shortest path duration (586 steps) and second-highest progress rate (0.0298m/step), but slightly higher turning ratio (0.758) compared to trajectory 0."
+    }
+  },
+  {
+    "group_id": "g0011",
+    "batch": "batch004",
+    "scene_id": "level99_seed879",
+    "ep_key": "ep_000013",
+    "score": 2.8995,
+    "rank": 2,
+    "advantage": 0.7045,
+    "episode_return": 129.5183,
+    "episode_length": 596,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.86,
+      "preference_rank": 3,
+      "reward_patch": "Good performance with 596 steps and strong progress rate (0.0293m/step), but marginally less efficient than trajectories 0 and 2 with higher turning ratio (0.768)."
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.8491,
+    "rank": 3,
+    "advantage": 0.5519,
+    "episode_return": 80.4145,
+    "episode_length": 1003,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.72,
+      "preference_rank": 3,
+      "reward_patch": "Successful collision-free navigation but inefficient with 1003 steps, low progress rate (0.0148m/step), and highest turning ratio (0.771) indicating excessive course corrections."
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": 2.8996,
+    "rank": 1,
+    "advantage": 0.5912,
+    "episode_return": 100.0034,
+    "episode_length": 537,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.94,
+      "preference_rank": 1,
+      "reward_patch": "Optimal trajectory: successful, collision-free, fastest completion (537 steps), highest progress rate (0.0276m/step), and best efficiency with similar safety margins to alternatives."
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.8963,
+    "rank": 2,
+    "advantage": 0.5887,
+    "episode_return": 107.2776,
+    "episode_length": 584,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 2,
+      "reward_patch": "Successful and collision-free with good efficiency (584 steps, 0.0254m/step progress rate) and smooth path (0.779 turning ratio), slightly slower than trajectory 1."
+    }
+  },
+  {
+    "group_id": "g0012",
+    "batch": "batch005",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": -0.0804,
+    "rank": 4,
+    "advantage": -1.7318,
+    "episode_return": -6.029,
+    "episode_length": 126,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Failed trajectory with collision; closest approach of 14.01m indicates the robot never reached the success zone and crashed before achieving meaningful progress toward the target."
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000010",
+    "score": -0.1077,
+    "rank": 4,
+    "advantage": -1.732,
+    "episode_return": -31.9676,
+    "episode_length": 348,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.15,
+      "preference_rank": 4,
+      "reward_patch": "Failed trajectory with collision that never reached target despite getting within 13m, resulting in complete mission failure."
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000011",
+    "score": 2.9207,
+    "rank": 1,
+    "advantage": 0.58,
+    "episode_return": 146.5584,
+    "episode_length": 418,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.92,
+      "preference_rank": 1,
+      "reward_patch": "Successful collision-free navigation with the highest progress rate (0.0355m/step) and excellent approach distance, demonstrating efficient goal-directed motion."
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000012",
+    "score": 2.914,
+    "rank": 3,
+    "advantage": 0.5749,
+    "episode_return": 140.608,
+    "episode_length": 473,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.85,
+      "preference_rank": 3,
+      "reward_patch": "Successful and collision-free with lowest average distance to goal (9.17m) but slowest progress rate (0.0314m/step) requiring 55 extra steps."
+    }
+  },
+  {
+    "group_id": "g0013",
+    "batch": "batch005",
+    "scene_id": "level99_seed257",
+    "ep_key": "ep_000013",
+    "score": 2.917,
+    "rank": 2,
+    "advantage": 0.5772,
+    "episode_return": 124.5357,
+    "episode_length": 411,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 2,
+      "reward_patch": "Successful collision-free navigation with near-optimal progress rate (0.0362m/step) and minimal steps (411), though slightly higher turning ratio indicates less smooth path than Trajectory 1."
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000006",
+    "score": 2.9001,
+    "rank": 3,
+    "advantage": -0.7266,
+    "episode_return": 121.7585,
+    "episode_length": 575,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 2,
+      "reward_patch": "Successful collision-free navigation with good progress rate (0.0278m/step) and moderate path smoothness, but requires 575 steps with slightly elevated turning ratio."
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000007",
+    "score": 2.8969,
+    "rank": 4,
+    "advantage": -1.2265,
+    "episode_return": 109.9687,
+    "episode_length": 583,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.82,
+      "preference_rank": 3,
+      "reward_patch": "Successful navigation but least efficient trajectory with lowest progress rate (0.0274m/step), highest step count (583), and highest average distance to goal (10.83m)."
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000008",
+    "score": 2.9118,
+    "rank": 1,
+    "advantage": 1.1503,
+    "episode_return": 147.8823,
+    "episode_length": 509,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.91,
+      "preference_rank": 1,
+      "reward_patch": "Best overall efficiency with highest progress rate (0.0314m/step), fewest steps (509), excellent path smoothness (0.733 turning ratio), and strong goal approach metrics."
+    }
+  },
+  {
+    "group_id": "g0014",
+    "batch": "batch005",
+    "scene_id": "level99_seed954",
+    "ep_key": "ep_000009",
+    "score": 2.9097,
+    "rank": 2,
+    "advantage": 0.8028,
+    "episode_return": 126.2858,
+    "episode_length": 488,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.87,
+      "preference_rank": 4,
+      "reward_patch": "Fast trajectory with highest progress rate (0.0327m/step) and fewest steps (488), but compromised path quality with highest turning ratio (0.773) indicating jerky navigation."
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000001",
+    "score": 2.9029,
+    "rank": 2,
+    "advantage": 0.9994,
+    "episode_return": 100.0658,
+    "episode_length": 504,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.92,
+      "preference_rank": 1,
+      "reward_patch": "Successful navigation with collision avoidance, good progress rate (0.0294m/step), smooth path (turning_ratio=0.73), and closest approach within success zone (2.5m)."
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000002",
+    "score": -0.1082,
+    "rank": 3,
+    "advantage": -0.9941,
+    "episode_return": -6.8181,
+    "episode_length": 403,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.28,
+      "preference_rank": 4,
+      "reward_patch": "Failed trajectory with collision occurrence, lowest progress rate (0.0246m/step), and poor closest approach (7.41m) indicating the robot never approached the goal effectively."
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000003",
+    "score": 2.9046,
+    "rank": 1,
+    "advantage": 1.0006,
+    "episode_return": 110.5445,
+    "episode_length": 507,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.91,
+      "preference_rank": 2,
+      "reward_patch": "Successful navigation with collision avoidance and excellent metrics (lowest avg_dist_to_goal=10.74m, closest_approach=2.51m, smooth turning_ratio=0.73), but required slightly more steps than trajectory 0."
+    }
+  },
+  {
+    "group_id": "g0015",
+    "batch": "batch006",
+    "scene_id": "level99_seed0",
+    "ep_key": "ep_000004",
+    "score": -0.1261,
+    "rank": 4,
+    "advantage": -1.0059,
+    "episode_return": -31.2042,
+    "episode_length": 534,
+    "success": false,
+    "collision": true,
+    "xai_interface": {
+      "deepseek_score": 0.18,
+      "preference_rank": 3,
+      "reward_patch": "Failed trajectory with collision, significantly higher step count (534), very poor progress rate (0.0158m/step), and worst closest approach (7.86m) indicating severe navigation difficulty."
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000010",
+    "score": 2.8975,
+    "rank": 3,
+    "advantage": -0.1235,
+    "episode_return": 100.9909,
+    "episode_length": 560,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 2,
+      "reward_patch": "Successful collision-free navigation with good progress rate (0.0301m/step) and reasonable step efficiency (560 steps), but slightly higher average distance to goal than optimal trajectories."
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000011",
+    "score": 2.8819,
+    "rank": 4,
+    "advantage": -1.5237,
+    "episode_return": 86.1412,
+    "episode_length": 686,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.72,
+      "preference_rank": 4,
+      "reward_patch": "Successful but least efficient trajectory, requiring 686 steps with the lowest progress rate (0.0246m/step) and highest average distance to goal (11.72m), indicating suboptimal path planning."
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000012",
+    "score": 2.9036,
+    "rank": 2,
+    "advantage": 0.4321,
+    "episode_return": 108.9054,
+    "episode_length": 514,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.91,
+      "preference_rank": 1,
+      "reward_patch": "Optimal trajectory balancing efficiency and smoothness with fewest steps (514), strong progress rate (0.0329m/step), lowest average goal distance (10.86m), and acceptable turning ratio despite slightly higher than average."
+    }
+  },
+  {
+    "group_id": "g0016",
+    "batch": "batch006",
+    "scene_id": "level99_seed1020",
+    "ep_key": "ep_000013",
+    "score": 2.9123,
+    "rank": 1,
+    "advantage": 1.2151,
+    "episode_return": 114.9167,
+    "episode_length": 439,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.85,
+      "preference_rank": 3,
+      "reward_patch": "Most efficient step-wise progression with highest progress rate (0.0385m/step) and fewest steps (439), but marginally outperformed by trajectory 2 due to slightly higher average goal distance and comparable turning behavior."
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000006",
+    "score": 2.8986,
+    "rank": 1,
+    "advantage": 0.8183,
+    "episode_return": 116.3789,
+    "episode_length": 579,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.88,
+      "preference_rank": 1,
+      "reward_patch": "Best overall efficiency with highest progress_rate (0.0259m/step), fewest steps (579), and lowest turning_ratio (0.739), while maintaining successful collision-free navigation."
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000007",
+    "score": 2.8945,
+    "rank": 3,
+    "advantage": 0.0189,
+    "episode_return": 106.8065,
+    "episode_length": 601,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.84,
+      "preference_rank": 2,
+      "reward_patch": "Lowest average distance to goal (9.19m) and successful navigation, but slightly reduced progress_rate and increased turning_ratio compared to trajectory 0."
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000008",
+    "score": 2.8985,
+    "rank": 2,
+    "advantage": 0.802,
+    "episode_return": 131.598,
+    "episode_length": 610,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.79,
+      "preference_rank": 3,
+      "reward_patch": "Moderate efficiency with above-average step count (610) and lowest progress_rate (0.0246m/step), though maintains successful collision-free navigation with similar turning behavior to trajectory 1."
+    }
+  },
+  {
+    "group_id": "g0017",
+    "batch": "batch006",
+    "scene_id": "level99_seed662",
+    "ep_key": "ep_000009",
+    "score": 2.886,
+    "rank": 4,
+    "advantage": -1.6392,
+    "episode_return": 105.8025,
+    "episode_length": 684,
+    "success": true,
+    "collision": false,
+    "xai_interface": {
+      "deepseek_score": 0.65,
+      "preference_rank": 4,
+      "reward_patch": "Significantly inefficient with longest path (684 steps), poorest progress_rate (0.0219m/step), and lowest final distance to goal (8.93m), indicating excessive meandering despite eventual success."
+    }
+  }
+]

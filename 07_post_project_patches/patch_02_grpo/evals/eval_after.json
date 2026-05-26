@@ -1,0 +1,122 @@
+{
+  "model": "/home/ubuntu/Robotics/models/corridor/policy_batch006_final.zip",
+  "grpo": "/home/ubuntu/Robotics/my_scripts/phase6/grpo_action_head.pth",
+  "episodes": 16,
+  "success_rate": 0.875,
+  "collision_rate": 0.125,
+  "avg_steps": 445.5625,
+  "episodes_detail": [
+    {
+      "episode": 1,
+      "success": true,
+      "collision": false,
+      "steps": 482,
+      "final_dist_m": 2.48
+    },
+    {
+      "episode": 2,
+      "success": true,
+      "collision": false,
+      "steps": 453,
+      "final_dist_m": 2.48
+    },
+    {
+      "episode": 3,
+      "success": false,
+      "collision": true,
+      "steps": 251,
+      "final_dist_m": 8.28
+    },
+    {
+      "episode": 4,
+      "success": true,
+      "collision": false,
+      "steps": 513,
+      "final_dist_m": 2.49
+    },
+    {
+      "episode": 5,
+      "success": true,
+      "collision": false,
+      "steps": 311,
+      "final_dist_m": 2.49
+    },
+    {
+      "episode": 6,
+      "success": true,
+      "collision": false,
+      "steps": 544,
+      "final_dist_m": 2.46
+    },
+    {
+      "episode": 7,
+      "success": true,
+      "collision": false,
+      "steps": 450,
+      "final_dist_m": 2.49
+    },
+    {
+      "episode": 8,
+      "success": true,
+      "collision": false,
+      "steps": 451,
+      "final_dist_m": 2.46
+    },
+    {
+      "episode": 9,
+      "success": true,
+      "collision": false,
+      "steps": 490,
+      "final_dist_m": 2.48
+    },
+    {
+      "episode": 10,
+      "success": true,
+      "collision": false,
+      "steps": 569,
+      "final_dist_m": 2.48
+    },
+    {
+      "episode": 11,
+      "success": false,
+      "collision": true,
+      "steps": 246,
+      "final_dist_m": 5.95
+    },
+    {
+      "episode": 12,
+      "success": true,
+      "collision": false,
+      "steps": 569,
+      "final_dist_m": 2.47
+    },
+    {
+      "episode": 13,
+      "success": true,
+      "collision": false,
+      "steps": 382,
+      "final_dist_m": 2.49
+    },
+    {
+      "episode": 14,
+      "success": true,
+      "collision": false,
+      "steps": 543,
+      "final_dist_m": 2.46
+    },
+    {
+      "episode": 15,
+      "success": true,
+      "collision": false,
+      "steps": 543,
+      "final_dist_m": 2.46
+    },
+    {
+      "episode": 16,
+      "success": true,
+      "collision": false,
+      "steps": 332,
+      "final_dist_m": 2.45
+    }
+  ]
+}

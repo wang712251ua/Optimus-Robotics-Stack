@@ -1,0 +1,59 @@
+{
+  "model": "/home/ubuntu/Robotics/models/corridor/policy_batch006_final.zip",
+  "train_groups": [
+    "g0015",
+    "g0016"
+  ],
+  "val_group": "g0017",
+  "train_frames": 4147,
+  "val_frames": 2474,
+  "best_val_loss": -0.2544176793169754,
+  "stop_reason": "early_stopping (patience=5)",
+  "epochs_ran": 6,
+  "hyperparams": {
+    "lr": 5e-05,
+    "weight_decay": 0.0001,
+    "beta_kl": 0.1,
+    "adv_clip": 2.0,
+    "kl_stop": 0.2,
+    "batch_size": 256
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": -0.136916,
+      "val_loss": -0.254418,
+      "val_kl": 0.002231
+    },
+    {
+      "epoch": 2,
+      "train_loss": -0.145516,
+      "val_loss": -0.243738,
+      "val_kl": 0.00641
+    },
+    {
+      "epoch": 3,
+      "train_loss": -0.148542,
+      "val_loss": -0.233946,
+      "val_kl": 0.012404
+    },
+    {
+      "epoch": 4,
+      "train_loss": -0.139607,
+      "val_loss": -0.224727,
+      "val_kl": 0.019413
+    },
+    {
+      "epoch": 5,
+      "train_loss": -0.168817,
+      "val_loss": -0.215273,
+      "val_kl": 0.027928
+    },
+    {
+      "epoch": 6,
+      "train_loss": -0.155517,
+      "val_loss": -0.204857,
+      "val_kl": 0.038083
+    }
+  ]
+}

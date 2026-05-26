@@ -1,0 +1,36 @@
+description: Action statistics from top-ranked (rank=1) vs bottom-ranked (rank=4)
+  trajectories. Used as non-invasive alignment reference. deepseek_score slot reserved
+  for xAI project.
+scoring:
+  formula: score = 2*success + 1*norm_return - 1*collision - 0.2*norm_length
+  rationale: return participates in ranking to distinguish within same success/fail
+    group
+top_rank_actions:
+  linear_x_mean: 0.6303
+  linear_x_std: 0.5599
+  angular_z_mean: -0.0034
+  angular_z_std: 0.725
+  n_frames: 44066
+bottom_rank_actions:
+  linear_x_mean: 0.6349
+  linear_x_std: 0.5551
+  angular_z_mean: 0.0092
+  angular_z_std: 0.7212
+  n_frames: 3940
+near_obstacle_actions:
+  threshold: depth_min < 0.3 (normalized)
+  top_rank:
+    linear_x_mean: 0.5853
+    linear_x_std: 0.5877
+    angular_z_mean: -0.0092
+    angular_z_std: 0.7285
+    n_frames: 32776
+  bottom_rank:
+    linear_x_mean: 0.5964
+    linear_x_std: 0.5785
+    angular_z_mean: 0.0022
+    angular_z_std: 0.7224
+    n_frames: 2925
+adapter_slot:
+  status: inactive
+  note: PPOPolicy.grpo_adapter=None; xAI project injects trained adapter here

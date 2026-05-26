@@ -1,0 +1,45 @@
+{
+  "total_groups": 18,
+  "scored_groups": 1,
+  "skipped_groups": 17,
+  "group_results": [
+    {
+      "group_id": "g0007",
+      "evaluations": [
+        {
+          "ep_key": "ep_000006",
+          "deepseek_score": 0.88,
+          "preference_rank": 1,
+          "formula_score": 2.916,
+          "formula_rank": 2,
+          "reward_patch": "Successfully reached target with no collision, good progress rate (0.0351m/step), and reasonable turning ratio (0.749), though required more steps than trajectory 2."
+        },
+        {
+          "ep_key": "ep_000007",
+          "deepseek_score": 0.15,
+          "preference_rank": 4,
+          "formula_score": -0.0838,
+          "formula_rank": 3,
+          "reward_patch": "Failed to reach target with collision occurring early, achieving only 11.34m closest approach and lowest progress rate (0.0306m/step), indicating poor obstacle avoidance and navigation."
+        },
+        {
+          "ep_key": "ep_000008",
+          "deepseek_score": 0.91,
+          "preference_rank": 2,
+          "formula_score": 2.9186,
+          "formula_rank": 1,
+          "reward_patch": "Successfully reached target with no collision, highest progress rate (0.0368m/step), and fewest steps (383), but slightly higher turning ratio (0.781) and marginally worse avg distance to goal than trajectory 0."
+        },
+        {
+          "ep_key": "ep_000009",
+          "deepseek_score": 0.08,
+          "preference_rank": 3,
+          "formula_score": -0.1038,
+          "formula_rank": 4,
+          "reward_patch": "Failed to reach target with collision occurring, extremely poor progress rate (0.0075m/step) indicating severe navigation inefficiency despite more steps than trajectory 1."
+        }
+      ]
+    }
+  ],
+  "total_scored_records": 72
+}

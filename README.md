@@ -14,8 +14,8 @@ The system is designed as one of three interconnected projects under the AGI Ful
 | Project | Role | Status |
 |---------|------|--------|
 | **Robot Body (this project)** | Physical perception, navigation, safety | ✅ Complete |
-| **xAI (Brain)** | Trajectory scoring via DeepSeek R1, GRPO alignment | 🔲 Planned |
-| **Neuralink (Interface)** | BCI signal integration, human-robot handoff | 🔲 Planned |
+| **xAI (Brain)** | Trajectory scoring via DeepSeek R1, GRPO alignment | ✅ Complete(Post-Project Patches) |
+| **Neuralink (Interface)** | BCI signal integration, human-robot handoff | ✅ Complete(Post-Project Patches) |
 
 Interface slots for xAI and Neuralink are pre-wired throughout this codebase. Cross-project integration is planned for future work.
 
@@ -487,3 +487,115 @@ These interfaces are preserved as extension points for future exploration. The i
 
 ---
 
+## Post-Project Patches
+
+After the main project reached completion, three independent modules were developed
+to close the planned interface slots that were deferred during the main development
+cycle. Each patch connects the robot stack to a different type of external intelligence:
+biological signals, large language model judgment, and visual semantic reasoning.
+
+Taken together, these patches move the system from a self-contained RL controller
+toward something closer to the original AGI Full-Stack vision — a robot that can
+receive input from a human brain, be evaluated by a language model, and interpret
+its environment through visual understanding.
+
+| Patch | Module | What it closes |
+|-------|--------|----------------|
+| 01 | BCI Bridge | Neuralink interface slot (`bci_active_flag`, `bci_override_signal`) |
+| 02 | Claude-Assisted GRPO | xAI interface slot (`deepseek_score`, `preference_rank`, `reward_patch`) |
+| 03 | VLA Semantic Perception | VLA 9-dimensional intent slot (perception validated, sealed during PPO) |
+
+---
+
+### Patch 01 — BCI: Brain Signals as Robot Commands
+
+The idea behind BCI in robotics is simple and consequential: if a person can
+imagine a movement, a machine should be able to detect that intention and act on
+it. This matters most for people who have lost motor function — paralysis, ALS,
+or limb loss — for whom standard interfaces like keyboards and joysticks are not
+accessible. A direct brain-to-robot pathway removes the physical barrier entirely.
+
+This patch demonstrates that pathway end-to-end. A Neural ODE model classifies
+motor imagery EEG signals (imagined left/right hand movement) into LEFT, RIGHT,
+or NONE. These classifications drive the robot's steering in real time. The robot
+moves forward continuously; the brain signal controls direction. An overhead camera
+records the full trajectory with a decision overlay — intent, confidence, and
+latency visible on every frame.
+
+Physical EEG hardware is not required to validate the pipeline. The test set from
+the BCI project is replayed through the same classifier that would process live
+signals. The robot's response is live; only the input source differs. Connecting
+a real headset requires changing one function call.
+
+**Result:** 95.6% classification accuracy on the test set, ~1.2ms inference
+latency per trial, full traversal driven by replayed brain signals.
+
+---
+
+### Patch 02 — Claude as GRPO Scorer: Language Model Preference as Alignment Signal
+
+Standard reinforcement learning reward functions are formulas. They measure what
+is easy to count — did the robot reach the goal, did it collide, how many steps
+did it take. But two trajectories can score identically on all these counts while
+looking very different to anyone watching: one navigates cleanly through a gap,
+the other stumbles through by luck. The formula cannot tell them apart.
+
+Large language models can. Given a description of what the robot did — how close
+it got, how efficiently it moved, how much it turned — a language model can reason
+about which trajectory showed better judgment, and explain why. This is exactly
+the kind of evaluation that reward functions struggle to express.
+
+This patch uses Claude to fill the scoring role originally reserved for a dedicated
+scoring model to be trained in the xAI project. Claude reads behavioral features
+extracted from each trajectory, scores them within their group, and writes a
+one-sentence explanation for each decision. These
+scores are then used to fine-tune the policy's action head — shifting the robot's
+behavior toward what the language model judged as better, without retraining the
+full policy or redesigning the reward function.
+
+The result demonstrates something broader than a 12.5% improvement in success
+rate: a language model's preference signal, computed offline from trajectory data,
+can produce measurable behavioral change in a physical control policy. This opens
+a path toward using LLM judgment as a general-purpose training signal for robotics
+— not just for this task, but for any scenario where the definition of "good
+behavior" is easier to describe in language than to encode in a formula.
+
+The xAI interface slot is now populated. When scoring model(xAI project) is ready, the swap is
+one line.
+
+**Result:** +12.5% success rate improvement (75% → 87.5%), collision rate halved
+(25% → 12.5%), on unseen scenes with a fixed random seed confirming generalization.
+
+---
+
+### Patch 03 — VLA: Vision to Language to Motion Intent
+
+Visual language models are trained to understand images the way humans do — not
+just to detect objects, but to describe spatial relationships, infer context, and
+reason about what should happen next. This patch asks whether that capability can
+be directed at a robot's camera feed and turned into navigation decisions.
+
+The answer is yes, with an important architectural boundary. Given a robot-perspective image and a structured prompt, Claude Haiku reliably identifies obstacle locations in the left, center, and right regions of the scene, determines which gaps are passable, and suggests the appropriate movement direction. This works across all three tested obstacle configurations — left-center blocked, right-center blocked, and left-right blocked — with correct action output in every case.
+
+The key boundary is between high-level semantic planning and low-level motion control. A language model running at 1 Hz can decide that the robot should turn left, but it should not replace the 10–100 Hz control loop that converts this intent into precise velocity commands using odometry feedback. These two functions belong to different layers of the system. If they are mixed together, the robot can behave unstably. A better architecture keeps them separate: the VLM acts as the planner, while a traditional controller executes the motion.
+
+This patch also documents a methodology for aligning a general-purpose VLM with
+a specific robot sensor — how to probe the model's natural vocabulary, validate
+output fields incrementally, and write prompts that the model responds to reliably.
+This process is transferable to any robot-VLM integration project.
+
+**Result:** 100% scene classification accuracy across three obstacle configurations.
+VLA 9-dimensional intent slot validated as an active perception pathway.
+
+---
+
+### Updated Interface Status
+
+| Interface | Main Project | Patch Status |
+|-----------|-------------|--------------|
+| xAI (`deepseek_score`) | Reserved, null | ✅ Populated by Claude (model(xAI project) swap-ready) |
+| Neuralink (`bci_active_flag`) | Validated, inactive | ✅ Active — EEG signals drive robot steering |
+| VLA (9-dim intent) | Sealed, all-zeros | ✅ Validated as active perception pathway |
+
+See `07_post_project_patches/README.md` for full implementation details,
+evaluation results, and file structure.
